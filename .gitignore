@@ -1,0 +1,6 @@
+# Keep the Downloads workspace out of this repository.
+*
+!.gitignore
+!web scraping project.ipynb
+!vgsales.csv/
+!vgsales.csv/vgsales.csv
